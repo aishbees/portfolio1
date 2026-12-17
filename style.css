@@ -242,3 +242,13 @@
  .editorial .figure img{max-height:none}
  .editorial .callout{font-size:19px}
 }
+
+/* Portfolio review updates: clearer technical caption, refined archive rows. */
+.home .feature-note{font-size:13px;line-height:1.55;color:#383a34;font-weight:500;letter-spacing:.01em}
+.home .project-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(120px,auto);column-gap:22px}
+.home .project-row .num{display:none}
+.home .project-row>span:nth-child(2){display:contents}
+.home .project-row .project-title{grid-column:1;font:400 21px/1.2 var(--editorial);letter-spacing:-.015em}
+.home .project-row .project-sub{grid-column:2;grid-row:1;font-size:15px;line-height:1.45;margin:0;color:#3f403b}
+.home .project-row .tag{grid-column:3;grid-row:1}
+@media(max-width:700px){.home .project-row{grid-template-columns:minmax(0,1fr) auto;gap:6px 12px}.home .project-row .project-title{grid-column:1}.home .project-row .project-sub{grid-column:1;grid-row:2;font-size:14px}.home .project-row .tag{grid-column:2;grid-row:1/3}}
