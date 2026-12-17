@@ -395,3 +395,10 @@ body{background:#fff;color:#222;font-size:15px;line-height:1.55}
  .editorial .case-section p{font-size:15px;line-height:1.55}
 }
 @media(max-width:480px){.featured{grid-template-columns:1fr}.feature-art{width:min(100%,180px)}}
+
+/* Writing & research: remove the panel treatment and let the book covers breathe. */
+.home .writing-section{background:transparent;border:0;padding:0;margin:0 0 30px}
+.home .writing-list{border-top:1px solid #bbb}
+.home .writing-thumb{border:0;background:transparent}
+.home .writing-row{border-color:#bbb}
+.home .writing-row:hover{background:#f7f8f3}
