@@ -1,0 +1,95 @@
+{
+  "title": "Trend Cemetery",
+  "intro": "Five viral trends, one question: when does online attention die? I modeled their lifecycles and turned the results into a digital cemetery.",
+  "details": {
+    "Role": "Researcher · Data analyst",
+    "Context": "INFO 206 final · UC Berkeley · Dec 2026",
+    "Methods & tools": "Python, Jupyter, Pandas, NumPy, Matplotlib"
+  },
+  "sections": [
+    {
+      "heading": "When does a trend disappear?",
+      "blocks": [
+        {
+          "text": "Raw popularity hides differences in how trends decline. I wanted a common scale and a transparent rule for when attention fades."
+        },
+        {
+          "image": "images/trend-cemetery/trend-graveyard.webp",
+          "caption": "Digital tombstones encode each trend’s measured status, peak and attention curve."
+        }
+      ]
+    },
+    {
+      "heading": "Defining a trend’s lifecycle",
+      "blocks": [
+        {
+          "metrics": {
+            "Monthly records": "131",
+            "Trends": "5",
+            "Aligned months": "22"
+          }
+        },
+        {
+          "text": "Normalized monthly Wikipedia pageviews to each trend’s peak (0–100), aligned at month zero. Burial = the start of three consecutive months below 10% of peak. Dalgona Coffee reached burial two months after its peak."
+        },
+        {
+          "image": "images/trend-cemetery/trend-curves.webp",
+          "caption": "Five peak-aligned curves with the burial threshold."
+        }
+      ]
+    },
+    {
+      "heading": "Comparing patterns of decline",
+      "blocks": [
+        {
+          "steps": {
+            "Normalize & align": "Convert attention to a proportion of peak, then compare common monthly windows.",
+            "Compare": "Cosine similarity between post-peak vectors.",
+            "Forecast": "Fit log-linear regression on months 1–11; test against persistence on months 12–21.",
+            "Visualize": "Build curves, similarity heatmap and digital tombstones with Pandas, NumPy and Matplotlib."
+          }
+        },
+        {
+          "metrics": {
+            "Fidget Spinner / Pokémon GO similarity": "0.975",
+            "Met burial rule": "4 / 5",
+            "Wordle attention at month 21": "32.5%"
+          }
+        },
+        {
+          "image": "images/trend-cemetery/trend-similarity.webp",
+          "caption": "Cosine similarity of post-peak attention patterns."
+        }
+      ]
+    },
+    {
+      "heading": "When a simpler model wins",
+      "blocks": [
+        {
+          "text": "Held-out mean absolute error in normalized percentage points; lower is better."
+        },
+        {
+          "values": {
+            "Log-linear regression": "3.05",
+            "Persistence baseline": "1.74"
+          }
+        },
+        {
+          "quote": "Persistence beat regression on all five trends. The simpler baseline was more reliable in this evaluation."
+        },
+        {
+          "image": "images/trend-cemetery/trend-forecast.webp",
+          "caption": "Forecasts compared with actual held-out attention."
+        }
+      ]
+    },
+    {
+      "heading": "A measure of attention, not cultural value",
+      "blocks": [
+        {
+          "text": "Pageviews measure attention to Wikipedia articles, not cultural relevance. Burial is a chosen threshold. Next: test more trends, sources and thresholds. ChatGPT assisted notebook development; data came from Wikimedia."
+        }
+      ]
+    }
+  ]
+}

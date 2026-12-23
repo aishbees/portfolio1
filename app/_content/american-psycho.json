@@ -1,0 +1,45 @@
+{
+  "title": "American Psycho: When Satire Becomes Aspiration",
+  "intro": "How internet communities reinterpreted a critique of consumerism through meme culture.",
+  "details": {
+    "Subject": "American Psycho",
+    "Theoretical framework": "Stuart Hall · Encoding / decoding",
+    "Focus": "Audience interpretation · Internet culture"
+  },
+  "sections": [
+    {
+      "heading": "The argument",
+      "blocks": [
+        {
+          "text": "Mary Harron’s film adaptation satirizes consumerism, status and narcissism. My essay examines how some online communities instead recast Patrick Bateman as aspirational."
+        },
+        {
+          "quote": "A creator can encode a message but cannot control how audiences decode it."
+        }
+      ]
+    },
+    {
+      "heading": "Three ways to read a text",
+      "blocks": [
+        {
+          "steps": {
+            "Dominant": "Accept the intended satire and critique of consumerism.",
+            "Negotiated": "Recognize the satire but interpret aspects through personal experience.",
+            "Oppositional": "Reverse or challenge the intended critique, repurposing its imagery."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Why it matters for design",
+      "blocks": [
+        {
+          "text": "Interfaces communicate an intended message, too. People reinterpret signals according to context, culture and their own goals. My essay made me more attentive to unintended readings — not just the designer’s intention."
+        },
+        {
+          "text": "Overview adapted from my essay introduction and argument; theoretical analysis, not empirical audience research."
+        }
+      ]
+    }
+  ]
+}

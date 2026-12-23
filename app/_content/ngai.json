@@ -1,0 +1,54 @@
+{
+  "title": "Sianne Ngai’s Minor Aesthetics",
+  "intro": "Using Sianne Ngai’s three aesthetic categories to examine how digital products shape feeling, attention and agency.",
+  "details": {
+    "Role": "Researcher & writer",
+    "Context": "Interdisciplinary design research",
+    "Methods & tools": "Critical analysis, literature synthesis, design framework"
+  },
+  "sections": [
+    {
+      "heading": "Why aesthetics matter",
+      "blocks": [
+        {
+          "text": "Ngai’s framework moves beyond beauty to examine the feelings embedded in everyday economic and social life. I explored what this means for technology."
+        },
+        {
+          "image": "images/ngai/ngai.webp",
+          "caption": "Reference from my original research: Sianne Ngai’s minor aesthetics."
+        }
+      ]
+    },
+    {
+      "heading": "Cute, interesting, and zany",
+      "blocks": [
+        {
+          "steps": {
+            "Cute": "Softness and vulnerability invite care, but can also establish an unequal relationship of control.",
+            "Interesting": "Novelty and exploration sustain curiosity — or simply capture attention.",
+            "Zany": "Playful energy and constant performance can conceal labor and strain."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "What the framework means for designers",
+      "blocks": [
+        {
+          "quote": "Aesthetic choices are also choices about power, attention and agency."
+        },
+        {
+          "text": "A friendly mascot, an endless discovery feed, or an animated interface is not neutral: its aesthetic affects how a user relates to the system."
+        }
+      ]
+    },
+    {
+      "heading": "Beyond usability",
+      "blocks": [
+        {
+          "text": "The framework encourages me to examine emotional and social consequences alongside functionality and usability. This is theoretical research, not an empirical product study."
+        }
+      ]
+    }
+  ]
+}

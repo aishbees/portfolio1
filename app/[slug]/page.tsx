@@ -1,0 +1,131 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { projects, featured, essays, type Block } from "../_components/projects";
+import Garden from "./Garden";
+
+type Props = { params: Promise<{ slug: string }> };
+export const dynamicParams = false;
+export const generateStaticParams = () =>
+  projects.map(({ slug }) => ({ slug }));
+async function getProject({ params }: Props) {
+  const { slug } = await params;
+  return projects.find((p) => p.slug === slug) ?? notFound();
+}
+export async function generateMetadata(props: Props) {
+  const { story } = await getProject(props);
+  return { title: story.title, description: story.intro };
+}
+
+function Content({ block: b }: { block: Block }) {
+  if (b.text) return <p>{b.text}</p>;
+  if (b.quote) return <blockquote>{b.quote}</blockquote>;
+  if (b.image)
+    return (
+      <figure>
+        <a href={"/" + b.image} target="_blank" rel="noopener">
+          <img loading="lazy" src={"/" + b.image} alt={b.caption} />
+        </a>
+        <figcaption>{b.caption} ↗</figcaption>
+      </figure>
+    );
+  if (b.steps)
+    return (
+      <dl>
+        {Object.entries(b.steps).map(([key, text]) => (
+          <div className="row py-4" key={key}>
+            <dt className="font-bold">{key}</dt>
+            <dd>{text}</dd>
+          </div>
+        ))}
+      </dl>
+    );
+  if (b.metrics)
+    return (
+      <div className="metrics">
+        {Object.entries(b.metrics).map(([key, value]) => (
+          <div key={key}>
+            <strong>{value}</strong>
+            {key}
+          </div>
+        ))}
+      </div>
+    );
+  if (b.values) {
+    const max = Math.max(...Object.values(b.values).map(Number));
+    return Object.entries(b.values).map(([key, value]) => (
+      <div className="my-5" key={key}>
+        <div className="flex justify-between gap-4">
+          {key}
+          <b>{value}</b>
+        </div>
+        <div className="bg-stone-200 mt-1">
+          <div
+            className="h-2 bg-blue-700"
+            style={{ width: `${(Number(value) / max) * 100}%` }}
+          />
+        </div>
+      </div>
+    ));
+  }
+}
+
+export default async function Project(props: Props) {
+  const project = await getProject(props);
+  const { slug, story, category, image } = project;
+  const work = featured.includes(project);
+  const next = projects[(projects.indexOf(project) + 1) % projects.length];
+  return (
+    <>
+      <div className="opening">
+        <Link className="label" href={work ? "/#work" : "/playground"}>
+          ← {work ? "Work" : "Playground"} / {category}
+        </Link>
+        <h1>{story.title}</h1>
+        <p>{story.intro}</p>
+      </div>
+      <dl className="grid md:grid-cols-3 gap-6 border-y py-7 mb-14">
+        {Object.entries(story.details).map(([key, value]) => (
+          <div key={key}>
+            <dt className="label mb-2">{key}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+      <div className="columnsLayout">
+        <aside>
+          <nav aria-label="Sections" className="grid gap-3">
+            <p className="label mb-2">On this page</p>
+            {story.sections.map(({ heading }, i) => (
+              <a key={heading} href={`#section-${i + 1}`}>
+                {heading}
+              </a>
+            ))}
+          </nav>
+        </aside>
+        <article className="story">
+          {essays.includes(project) && slug !== "ngai" && (
+            <Content
+              block={{
+                image: image + ".webp",
+                caption: "Conceptual editorial illustration",
+              }}
+            />
+          )}
+          {story.sections.map(({ heading, blocks }, i) => (
+            <section className="mb-16" key={heading} id={`section-${i + 1}`}>
+              <h2>{heading}</h2>
+              {blocks.map((block, j) => (
+                <Content key={j} block={block} />
+              ))}
+              {slug === "focus-garden" && i === 2 && <Garden />}
+            </section>
+          ))}
+        </article>
+      </div>
+      <Link href={"/" + next.slug} className="sectionHead">
+        <span className="label">Next project</span>
+        <h3>{next.story.title} ↗</h3>
+      </Link>
+    </>
+  );
+}

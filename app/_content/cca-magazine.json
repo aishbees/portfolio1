@@ -1,0 +1,68 @@
+{
+  "title": "CCA Magazine",
+  "intro": "Three annual editions, many audiences, limited page space. I designed an editorial system that balances youth voices, academy news and sponsor visibility.",
+  "details": {
+    "Role": "Lead Magazine Designer & Editor",
+    "Context": "California Cricket Academy · 2024–2026 editions",
+    "Methods & tools": "Adobe InDesign, Photoshop, Illustrator, content taxonomy"
+  },
+  "sections": [
+    {
+      "heading": "The editorial challenge",
+      "blocks": [
+        {
+          "metrics": {
+            "Annual editions": "3",
+            "Pages per issue": "40+",
+            "Readers": "1,000+"
+          }
+        },
+        {
+          "text": "Players want recognition, parents want memories, the academy wants to share accomplishments and advertisers need visibility. Every audience competes for finite space."
+        },
+        {
+          "image": "images/cca-magazine/cca-cover.webp",
+          "caption": "May 2026 · Issue 08: a people-centered festival cover."
+        }
+      ]
+    },
+    {
+      "heading": "Content strategy",
+      "blocks": [
+        {
+          "steps": {
+            "Players": "Prioritized youth stories, photography and artwork.",
+            "Academy": "Organized milestones into readable editorial features.",
+            "Sponsors": "Balanced visibility for 40+ advertisers with the magazine identity."
+          }
+        },
+        {
+          "quote": "The reader, not the content type, guided the information hierarchy."
+        }
+      ]
+    },
+    {
+      "heading": "The visual system",
+      "blocks": [
+        {
+          "text": "I created a repeatable visual language using typography, grid structure and distinct treatments for stories, artwork and data."
+        },
+        {
+          "image": "images/cca-magazine/cca-spread.webp",
+          "caption": "A two-page spread pairs a technical cricket article with youth artwork."
+        }
+      ]
+    },
+    {
+      "heading": "Print production",
+      "blocks": [
+        {
+          "text": "I led visual concepts, content organization, typesetting, layout, image handling, editorial review and print/digital preparation."
+        },
+        {
+          "text": "Next: evaluate reader feedback and discoverability, rather than equating circulation with design success."
+        }
+      ]
+    }
+  ]
+}

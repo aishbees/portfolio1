@@ -1,0 +1,44 @@
+{
+  "title": "Twilight: Beyond Consumption",
+  "intro": "What happens when a commercial franchise becomes a community’s own cultural language?",
+  "details": {
+    "Subject": "Twilight",
+    "Theoretical framework": "Theodor Adorno · John Fiske",
+    "Focus": "Fandom · Popular culture · Participation"
+  },
+  "sections": [
+    {
+      "heading": "The argument",
+      "blocks": [
+        {
+          "text": "Twilight is both a commercially produced franchise and a source of creative engagement for fans. Its critics, producers and audiences negotiate the cultural value of the same work."
+        },
+        {
+          "quote": "Popular culture is shaped by the people who engage with it, not only by the industry that produces it."
+        }
+      ]
+    },
+    {
+      "heading": "Two theoretical lenses",
+      "blocks": [
+        {
+          "steps": {
+            "Theodor Adorno": "The culture industry encourages standardized media and commercial production.",
+            "John Fiske": "Fans are active participants who form social relationships and create cultural meaning."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Why it matters for design",
+      "blocks": [
+        {
+          "text": "Products with active communities are more than what their creators prescribe. This essay encourages me to recognize the relationship between business goals, community practices and user agency."
+        },
+        {
+          "text": "Overview adapted from my essay introduction and argument; theoretical analysis, not empirical audience research."
+        }
+      ]
+    }
+  ]
+}

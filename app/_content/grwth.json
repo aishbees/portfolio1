@@ -1,0 +1,78 @@
+{
+  "title": "GRWTH",
+  "intro": "A screen-free interactive plant that invites classroom reflection through ambient light, sound and physical petals.",
+  "details": {
+    "Role": "Team project · Interaction design & prototyping",
+    "Context": "New Media C265 · UC Berkeley",
+    "Methods & tools": "Arduino, microphone, photoresistor, LED, piezo"
+  },
+  "sections": [
+    {
+      "heading": "Reflection without a screen",
+      "blocks": [
+        {
+          "text": "How might a shared object encourage reflection without asking children to constantly report their feelings?"
+        },
+        {
+          "image": "images/grwth/grwth-interaction.webp",
+          "caption": "Testing the plant prototype: physical petals, ambient light and a hands-on check-in."
+        },
+        {
+          "image": "images/grwth/grwth-prototype.webp",
+          "caption": "Working plant prototype with physical petals and visible electronics."
+        }
+      ]
+    },
+    {
+      "heading": "From sketches to a living object",
+      "blocks": [
+        {
+          "text": "We explored individual and collective interactions, using growth as a familiar metaphor for change."
+        },
+        {
+          "image": "images/grwth/grwth-sketches.webp",
+          "caption": "Early sketches of placement, petal form and interaction."
+        }
+      ]
+    },
+    {
+      "heading": "Making the plant respond",
+      "blocks": [
+        {
+          "steps": {
+            "Sense": "Microphone and photoresistor capture environmental context.",
+            "Interact": "Petals invite intentional participation.",
+            "State": "Seed, Sprout, Bud and Bloom represent growth.",
+            "Respond": "Arduino controls LEDs and piezo feedback."
+          }
+        },
+        {
+          "image": "images/grwth/grwth-sensor.webp",
+          "caption": "Electronic components and enclosure during prototyping."
+        }
+      ]
+    },
+    {
+      "heading": "Designing for agency and privacy",
+      "blocks": [
+        {
+          "quote": "A plant, not a monitoring device."
+        },
+        {
+          "text": "A loud room could mean distraction or an excellent group discussion. A microphone can’t tell us which. That’s why the distinction between ambient signals and deliberate participation matters: the petals give students a way to choose when to interact."
+        },
+        {
+          "text": "The prototype hasn’t been validated in a classroom. Before using it there, I’d test whether students interpret the growth stages as an invitation to reflect or as a grade for the class."
+        }
+      ]
+    },
+    {
+      "heading": "What building together taught me",
+      "blocks": [
+        {
+          "text": "Created with Paris Javier and Ernest Kohler. I learned how materials, feedback timing and sensor ambiguity shape physical interactions."
+        }
+      ]
+    }
+  ]
+}

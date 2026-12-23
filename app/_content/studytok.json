@@ -1,0 +1,103 @@
+{
+  "title": "StudyTok",
+  "intro": "Can a search engine uncover how students perform productivity online? I turned 307 StudyTok records into a searchable research collection using NLP and information retrieval.",
+  "details": {
+    "Role": "Researcher · Developer",
+    "Context": "INFO 202 · UC Berkeley · Fall 2026",
+    "Methods & tools": "Python, TF-IDF, logistic regression, BM25, Streamlit"
+  },
+  "sections": [
+    {
+      "heading": "Why study StudyTok?",
+      "blocks": [
+        {
+          "text": "StudyTok mixes study routines, aspirational aesthetics, and academic advice. Hashtags alone cannot distinguish these meanings."
+        },
+        {
+          "quote": "I built a taxonomy and search interface to explore the difference between studying and performing productivity."
+        },
+        {
+          "image": "images/studytok/studytok-interface.webp",
+          "caption": "Original StudyTok Explorer research interface."
+        }
+      ]
+    },
+    {
+      "heading": "From videos to a taxonomy",
+      "blocks": [
+        {
+          "metrics": {
+            "Source records": "307",
+            "Reference labels": "200",
+            "Axial categories": "3"
+          }
+        },
+        {
+          "text": "Combining overlay text, captions, hashtags, and visual descriptions, I independently labeled 200 records. The labels describe three ways creators represent academic work."
+        },
+        {
+          "values": {
+            "Recognizable studying": "45",
+            "Performing productivity": "61",
+            "Motivating action": "94"
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Building the search system",
+      "blocks": [
+        {
+          "steps": {
+            "Prepare": "Structured the export and excluded duplicate links from the train/test pool.",
+            "Represent": "Converted the recorded text into TF-IDF unigram and bigram features.",
+            "Classify": "Balanced logistic regression; stratified 80/20 split, seed 202.",
+            "Retrieve": "BM25 ranking; six queries with 60 independently completed relevance judgments.",
+            "Explore": "Streamlit interface for faceted browsing and ranked keyword search."
+          }
+        },
+        {
+          "image": "images/studytok/studytok-search.webp",
+          "caption": "Original ranked search and faceted browsing interface."
+        }
+      ]
+    },
+    {
+      "heading": "Where search succeeds — and where it doesn’t",
+      "blocks": [
+        {
+          "metrics": {
+            "Held-out label agreement": "67.5%",
+            "Mean precision@5": "70%",
+            "Evaluated queries": "6"
+          }
+        },
+        {
+          "image": "images/studytok/studytok-retrieval.webp",
+          "caption": "Precision@5 and precision@10 for each evaluated query."
+        },
+        {
+          "quote": "“Study timer” retrieved 5/5 relevant results; “exam stress” and “aesthetic desk” retrieved 2/5. Concrete activities were easier to retrieve than interpretive concepts in this small evaluation."
+        },
+        {
+          "image": "images/studytok/studytok-confusion.webp",
+          "caption": "Confusion matrix for held-out reference labels."
+        }
+      ]
+    },
+    {
+      "heading": "What I’d investigate next",
+      "blocks": [
+        {
+          "text": "A researcher looking for exam stress may not know which words a creator used. I’d compare keyword search alone with a version that suggests related terms and lets people narrow the results by category. I’d measure whether researchers find a relevant example in their first five results and ask why they chose it."
+        },
+        {
+          "text": "Six queries give me a starting point. Agreement measures consistency with my own labels, so I’d also ask a second reviewer to judge results and revisit categories where we disagree."
+        },
+        {
+          "text": "I completed the reference labels and judgments independently; AI assisted software development and evaluation tooling."
+        }
+      ]
+    }
+  ]
+}

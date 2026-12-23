@@ -1,0 +1,59 @@
+{
+  "title": "Focus Garden",
+  "intro": "A focus-app concept that replaces streak pressure with calm visuals, check-ins and a growing garden.",
+  "details": {
+    "Role": "Concept & interaction designer",
+    "Context": "Student-focused design project",
+    "Methods & tools": "Interaction design, prototyping, feedback synthesis"
+  },
+  "sections": [
+    {
+      "heading": "Rethinking productivity",
+      "blocks": [
+        {
+          "text": "Productivity tools often punish interruptions. I explored a gentler way for students to return to focus."
+        },
+        {
+          "image": "images/focus-garden/focus.webp",
+          "caption": "Focus Garden prototype: sessions, check-ins and visible growth."
+        }
+      ]
+    },
+    {
+      "heading": "What early feedback revealed",
+      "blocks": [
+        {
+          "text": "Early feedback identified confusing navigation and unclear growth states. Users responded positively to calm visuals and non-punitive language."
+        },
+        {
+          "image": "images/focus-garden/focus-review.webp",
+          "caption": "Early home screen: the timer and garden were the two entry points."
+        }
+      ]
+    },
+    {
+      "heading": "The changes I made",
+      "blocks": [
+        {
+          "steps": {
+            "Navigation": "The early screen gave the timer and garden similar weight. In the mobile prototype I kept one central start action and moved the garden into persistent navigation.",
+            "Growth": "Made stages more distinct.",
+            "Motion": "Smoothed growth transitions.",
+            "Tone": "Used supportive language after missed sessions."
+          }
+        },
+        {
+          "text": "The original screens show what happens after a successful session. What about the student who gets pulled away? In this new sketch, try pausing and coming back. The garden keeps its growth, and the student can resume or start again."
+        }
+      ]
+    },
+    {
+      "heading": "What I’d test next",
+      "blocks": [
+        {
+          "text": "I’d ask students to pause a session, come back and explain what happened to their progress before touching the screen. Can they resume without help? Do they expect to lose a plant? The initial feedback was qualitative; I haven’t measured a productivity gain."
+        }
+      ]
+    }
+  ]
+}

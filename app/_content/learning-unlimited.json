@@ -1,0 +1,69 @@
+{
+  "title": "Learning Unlimited",
+  "intro": "Research, outreach and registration work supporting access to enrichment classes for middle- and high-school students.",
+  "details": {
+    "Role": "Growth & Resource Coordinator",
+    "Context": "Learning Unlimited · Aug 2024–Aug 2025",
+    "Methods & tools": "Stakeholder research, journey analysis, communication, operational metrics"
+  },
+  "sections": [
+    {
+      "heading": "Who gets to participate?",
+      "blocks": [
+        {
+          "text": "Access begins before registration: students need to find an opportunity, understand it and know how to participate."
+        },
+        {
+          "image": "images/learning-unlimited/lu.webp",
+          "caption": "Learning Unlimited program identity."
+        }
+      ]
+    },
+    {
+      "heading": "Tracing the participation journey",
+      "blocks": [
+        {
+          "steps": {
+            "Understand": "Researched how students and schools discover, register for and attend classes.",
+            "Outreach": "Identified communication gaps for underserved schools.",
+            "Translate": "Synthesized feedback into website and registration recommendations.",
+            "Coordinate": "Supported resources, scheduling and communications."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "From discovery to attendance",
+      "blocks": [
+        {
+          "metrics": {
+            "Student profiles": "418",
+            "Enrolled": "303",
+            "Live attendees": "208"
+          }
+        },
+        {
+          "values": {
+            "Created profiles": "418",
+            "Enrolled": "303",
+            "Attended": "208"
+          }
+        },
+        {
+          "text": "39 classes, 70 sections, 74 instructors, including 30 first-time teachers. Program-level counts, not causal outcomes of my recommendations."
+        }
+      ]
+    },
+    {
+      "heading": "Access as an end-to-end experience",
+      "blocks": [
+        {
+          "text": "If these counts follow the same cohort, 115 students created profiles without enrolling and 95 enrolled without attending. I’d first investigate the second gap: those students had already chosen a class, so their experience could help distinguish scheduling conflicts from unclear joining instructions."
+        },
+        {
+          "text": "I’d validate that hypothesis with students before changing registration. If instructions were the barrier, I’d test a simpler confirmation message and compare attendance among enrolled students across similar cohorts."
+        }
+      ]
+    }
+  ]
+}

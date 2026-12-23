@@ -1,0 +1,62 @@
+{
+  "title": "Arts Research Center",
+  "intro": "At UC Berkeley’s Arts Research Center, I made complex research and public programming easier to discover and understand.",
+  "details": {
+    "Role": "Research & Communication Intern",
+    "Context": "UC Berkeley · Aug 2025–May 2026",
+    "Methods & tools": "Information architecture, WCAG 2.1 AA, content strategy, Mailchimp"
+  },
+  "sections": [
+    {
+      "heading": "Making research approachable",
+      "blocks": [
+        {
+          "text": "Artists, students, researchers and the public arrive with different needs. The challenge was finding the right content without adding unnecessary complexity."
+        },
+        {
+          "image": "images/arts-research-center/arc.webp",
+          "caption": "Arts Research Center website and public programming."
+        }
+      ]
+    },
+    {
+      "heading": "A clearer path through the website",
+      "blocks": [
+        {
+          "steps": {
+            "Organize": "Reviewed information architecture across programs and events.",
+            "Make accessible": "Applied WCAG 2.1 AA principles to content and layout.",
+            "Translate": "Reworked interdisciplinary research for broad audiences.",
+            "Connect": "Designed event visuals, email campaigns and web communications."
+          }
+        }
+      ]
+    },
+    {
+      "heading": "The reach of the work",
+      "blocks": [
+        {
+          "metrics": {
+            "Email subscribers": "11k+",
+            "Weekly campaigns": "3+",
+            "Accessibility framework": "AA"
+          }
+        },
+        {
+          "text": "These figures describe communication scope and the framework used, not measured improvements in accessibility compliance or task completion."
+        }
+      ]
+    },
+    {
+      "heading": "What I learned about accessibility",
+      "blocks": [
+        {
+          "text": "A visitor deciding whether to attend an event needs the date, location and access information. A researcher may want the full program context. Clear headings let the first reader skip ahead without taking depth away from the second."
+        },
+        {
+          "text": "To evaluate the structure, I’d ask someone unfamiliar with the center to find an upcoming public event and explain how to attend. I’d repeat the task with screen reader users and check where the heading order or link labels slow them down."
+        }
+      ]
+    }
+  ]
+}

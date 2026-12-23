@@ -1,0 +1,114 @@
+{
+  "title": "Emergency Mode",
+  "intro": "When life interrupts a student’s day, the hard part is deciding what can wait. Emergency Mode helps students recover with a smaller plan they can review and approve.",
+  "details": {
+    "Role": "Team project · UX research & interaction design",
+    "Context": "INFO 213 · UC Berkeley · Fall 2026",
+    "Methods & tools": "Needfinding interviews, affinity mapping, prototyping, concept testing"
+  },
+  "sections": [
+    {
+      "heading": "When a plan stops fitting",
+      "blocks": [
+        {
+          "text": "Students already have calendars, task lists and reminders. Those tools record commitments. They do not help someone decide what is realistic after an unexpected interview, a housing search or a sudden drop in energy."
+        },
+        {
+          "quote": "My calendar tells me what’s due, but it doesn’t help me decide what’s realistic when my time or energy changes."
+        },
+        {
+          "text": "With Haesol, Lance Santana and Christine, I researched how students stay engaged when routines break. The question we kept returning to: how might we help students stay engaged in their learning when unexpected life changes disrupt their routines, responsibilities and ability to focus?"
+        },
+        {
+          "image": "images/emergency-mode/today.webp",
+          "caption": "Today offers Emergency Mode when the day already looks full."
+        }
+      ]
+    },
+    {
+      "heading": "What students told us",
+      "blocks": [
+        {
+          "metrics": {
+            "Needfinding interviews": "4",
+            "Concepts tested": "3",
+            "Preferred Emergency Mode": "3 / 4"
+          }
+        },
+        {
+          "text": "Across four Berkeley students, the shared problem was mental load. Time in a calendar did not equal usable capacity. Under pressure, habits disappeared and people shifted from planned study to reactive deadline chasing."
+        },
+        {
+          "steps": {
+            "Capacity": "Available hours were not the same as hours a student could actually concentrate.",
+            "Tradeoffs": "When everything looked important, students needed permission to do less.",
+            "Control": "Automated suggestions felt useful only when they were explainable and easy to override.",
+            "Effort": "A recovery tool that required heavy setup would consume the attention it was meant to protect."
+          }
+        },
+        {
+          "quote": "Everything looked important on my list, but I couldn’t give everything the same attention."
+        }
+      ]
+    },
+    {
+      "heading": "Three directions, one choice",
+      "blocks": [
+        {
+          "text": "We explored 25 ideas, then tested three bets: an adaptive planner, an AI clone that could recover missed class context, and a buddy system for peer catch-up."
+        },
+        {
+          "steps": {
+            "Emergency Mode": "A short check-in, then a smaller plan that separates essential work from what can wait.",
+            "DoubleMe": "A disclosed AI representative for approved sessions. Participants worried about accuracy, consent and an AI speaking for them.",
+            "Student Buddy": "Peer matching for notes and accountability. Students already used group chats and were reluctant to ask classmates."
+          }
+        },
+        {
+          "text": "Emergency Mode addressed the recurring decision that showed up before or alongside other recovery needs: what to prioritize when the original plan is no longer realistic. We selected it from qualitative preference and interview feedback, not from comparative usability metrics."
+        }
+      ]
+    },
+    {
+      "heading": "A plan students can approve",
+      "blocks": [
+        {
+          "text": "Testing showed that rearranging tasks was not enough. The first prototype still left too many must-dos, mismatched check-in values with the plan, and made undo unreliable. The revised flow reduces the day, shows the time math and waits for approval before anything moves."
+        },
+        {
+          "image": "images/emergency-mode/checkin.webp",
+          "caption": "A skippable check-in captures feeling, energy and realistic study time. Personal commitments stay separate."
+        },
+        {
+          "image": "images/emergency-mode/plan.webp",
+          "caption": "The adjusted plan sizes essential work to capacity and explains why the day got smaller."
+        },
+        {
+          "image": "images/emergency-mode/approve.webp",
+          "caption": "Nothing changes until the student reviews the proposed moves and approves the plan."
+        },
+        {
+          "quote": "I’d want control over the final decision — with an option to edit or undo the changes."
+        },
+        {
+          "image": "images/emergency-mode/progress.webp",
+          "caption": "Progress counts only completed work and keeps deferred tasks visible."
+        }
+      ]
+    },
+    {
+      "heading": "What still needs testing",
+      "blocks": [
+        {
+          "text": "Most of what we learned came from what students told us, not from watching everyone complete the same interactive tasks. Prototype fidelity also varied across sessions."
+        },
+        {
+          "text": "Next, I would test the revised flow with the same prototype for every participant: time to an approved plan, errors, undo use and whether a student can finish without help. Open gaps remain around calendar sync, showing where deferred work lands, and what to do when planning is not enough."
+        },
+        {
+          "text": "Created with Haesol, Lance Santana and Christine. AI tools helped organize research notes and presentation drafts; interview findings, design decisions and prototype screens came from the team."
+        }
+      ]
+    }
+  ]
+}

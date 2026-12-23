@@ -1,5 +1,22 @@
 # Aisha Kazi — Design Archive
 
-Original HTML, CSS and images recovered from the site. Upload the contents of this folder to a GitHub repository, then enable Pages from main / (root).
+Next.js portfolio for product design, research, and interactive prototypes.
 
-Missing: assets/aisha-kazi-resume.pdf and three DM font files in assets/fonts (CSS uses fallback fonts until supplied). Other missing references: assets/aisha-kazi-resume.pdf, assets/cca-team.webp
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+The app runs at [http://127.0.0.1:3001](http://127.0.0.1:3001).
+
+## Project layout
+
+- `app/` — routes, shared UI, and case-study content
+- `public/images/` — project images grouped by case study
+- `archive/` — original static HTML, CSS, and images
+
+## Missing assets
+
+The original site referenced `assets/aisha-kazi-resume.pdf`, `assets/cca-team.webp`, and three DM font files in `assets/fonts`.
