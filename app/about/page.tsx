@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 export const metadata = { title: "About" };
 const experience = [
@@ -42,6 +43,16 @@ export default function About() {
       </div>
       <div className="columnsLayout">
         <aside>
+          <Image
+            className="portrait"
+            src="/images/about/aisha.webp"
+            alt="Aisha Kazi"
+            width={996}
+            height={1024}
+            sizes="(max-width: 767px) 90vw, 280px"
+            preload
+            fetchPriority="high"
+          />
           <p className="label">UC Berkeley · 2026–2028</p>
           <p className="my-4">Master of Information Management and Systems</p>
           <a

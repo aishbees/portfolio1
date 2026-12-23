@@ -1,13 +1,13 @@
-import { Cards, Rows, essays, experiments } from "../_components/projects";
-export const metadata = { title: "Playground" };
+import { Cards, Rows, essays, experiments, featured } from "../_components/projects";
+export const metadata = { title: "All projects" };
 
 export default function Playground() {
   return (
     <>
       <div className="opening">
-        <p className="label">More projects and writing</p>
+        <p className="label">Projects and writing</p>
         <h1>
-          Playground<em>.</em>
+          All projects<em>.</em>
         </h1>
         <p>
           Case studies, experiments and essays about how people learn, find
@@ -15,7 +15,7 @@ export default function Playground() {
         </p>
       </div>
       <h2 className="mb-7">Projects</h2>
-      <Cards items={experiments} />
+      <Cards items={[...featured, ...experiments]} />
       <h2 className="mt-24 mb-7" id="writing">
         Writing & research
       </h2>

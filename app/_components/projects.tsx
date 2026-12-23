@@ -100,14 +100,9 @@ export const essays = [
     "american-psycho",
     psycho,
     "Media studies",
-    "images/american-psycho/american-psycho-editorial",
+    "images/american-psycho/american-psycho-cover",
   ),
-  project(
-    "twilight",
-    twilight,
-    "Fandom",
-    "images/twilight/twilight-editorial",
-  ),
+  project("twilight", twilight, "Fandom", "images/twilight/twilight-cover"),
 ];
 export const projects = [...featured, ...experiments, ...essays];
 type Project = (typeof projects)[number];
@@ -144,12 +139,12 @@ export function Rows({ items }: { items: Project[] }) {
       href={"/" + p.slug}
       className="row flex gap-5 md:gap-9 items-center py-6"
     >
-      <span className={"thumb " + p.slug}>
+      <span className={"thumb " + p.slug + (essays.includes(p) ? " book" : "")}>
         <Image
           src={`/${p.image}.webp`}
           alt=""
-          width={144}
-          height={108}
+          width={essays.includes(p) ? 96 : 144}
+          height={essays.includes(p) ? 144 : 108}
           className="thumbImg"
         />
       </span>
@@ -162,4 +157,28 @@ export function Rows({ items }: { items: Project[] }) {
       </span>
     </Link>
   ));
+}
+
+export function WritingList({ items }: { items: Project[] }) {
+  return (
+    <div className="writingList" id="writing">
+      {items.map((essay) => (
+        <Link key={essay.slug} href={"/" + essay.slug}>
+          <span className={"writingCover " + essay.slug}>
+            <Image
+              src={`/${essay.image}.webp`}
+              alt=""
+              width={88}
+              height={132}
+            />
+          </span>
+          <span>
+            <span className="label">{essay.category}</span>
+            {essay.story.title}
+          </span>
+          <span aria-hidden>↗</span>
+        </Link>
+      ))}
+    </div>
+  );
 }

@@ -71,7 +71,7 @@ function Content({ block: b }: { block: Block }) {
 
 export default async function Project(props: Props) {
   const project = await getProject(props);
-  const { slug, story, category, image } = project;
+  const { slug, story, category } = project;
   const work = featured.includes(project);
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
   return (
@@ -106,7 +106,7 @@ export default async function Project(props: Props) {
           {essays.includes(project) && slug !== "ngai" && (
             <Content
               block={{
-                image: image + ".webp",
+                image: `images/${slug}/${slug}-editorial.webp`,
                 caption: "Conceptual editorial illustration",
               }}
             />

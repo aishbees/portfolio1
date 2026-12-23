@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Cards, essays, featured } from "./_components/projects";
+import { Cards, essays, featured, WritingList } from "./_components/projects";
 
 function Flower() {
   return (
@@ -62,30 +62,21 @@ export default function Home() {
           <span className="label">01 — 04</span>
         </div>
         <Cards items={featured} />
+        <div className="allProjects">
+          <Link className="pill" href="/playground">
+            All projects ↗
+          </Link>
+        </div>
       </section>
       <section className="sectionHead mt-24">
         <div>
-          <h2>Beyond the screen</h2>
+          <h2>Writing</h2>
           <p className="mt-3">
-            Product strategy, data experiments, editorial design and essays.
+            Essays on aesthetics, media, and how people make sense of culture.
           </p>
         </div>
-        <Link className="pill" href="/playground">
-          Explore Playground ↗
-        </Link>
       </section>
-      <div className="writingList" id="writing">
-        <p className="label">Writing</p>
-        {essays.map((essay) => (
-          <Link key={essay.slug} href={"/" + essay.slug}>
-            <span>
-              <span className="label">{essay.category}</span>
-              {essay.story.title}
-            </span>
-            <span aria-hidden>↗</span>
-          </Link>
-        ))}
-      </div>
+      <WritingList items={essays} />
     </>
   );
 }
