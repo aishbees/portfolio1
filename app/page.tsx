@@ -1,82 +1,43 @@
 import Link from "next/link";
+import Flower from "./_components/Flower";
 import { Cards, essays, featured, WritingList } from "./_components/projects";
-
-function Flower() {
-  return (
-    <svg className="flower" viewBox="0 0 120 120" aria-hidden>
-      <g
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="3.5"
-        strokeLinecap="round"
-      >
-        {Array.from({ length: 9 }, (_, i) => (
-          <path
-            key={i}
-            transform={`rotate(${i * 40} 60 60)`}
-            d={`M58 54 C ${25 + i} ${4 + i}, 84 ${-14 + i}, 64 54`}
-          />
-        ))}
-        <circle cx="60" cy="60" r="10" fill="var(--paper)" />
-        <path d="M55 61q5 7 10-1M56 56v1m7-1v1" strokeWidth="2" />
-      </g>
-    </svg>
-  );
-}
 
 export default function Home() {
   return (
     <>
-      <section className="hero grid md:grid-cols-[1.45fr_1fr] gap-10 items-center">
-        <h1>
-          Curiosity,
-          <br />
-          <em>by design.</em>
-          <Flower />
-        </h1>
-        <div className="intro">
-          <p className="label flex items-center gap-3">
-            <i /> Berkeley, CA · UC Berkeley MIMS
-          </p>
-          <p className="my-5">
-            <strong>Hi, I’m Aisha Kazi.</strong> I’m a product designer and
-            researcher at UC Berkeley. I turn complex systems into thoughtful,
-            intuitive experiences.
-          </p>
-          <p className="text-base">
-            Seeking a product design internship for Summer 2027.
-          </p>
-          <div className="flex flex-wrap gap-6 items-center mt-7 text-base">
-            <a className="pill solid" href="#work">
-              View work ↓
-            </a>
-            <Link className="underline underline-offset-4" href="/about">
-              More about me ↗
-            </Link>
+      <section className="hero grid md:grid-cols-[1.25fr_1fr] gap-10 items-center">
+          <h1><span>Curiosity,<Flower /></span><em>by design.</em></h1>
+          <div className="intro">
+            <p>
+              Hi, I’m Aisha! I came to product design through literature and media studies. Now, at UC Berkeley’s School of Information, I explore how people make sense of the world through technology.
+            </p>
+            <p className="label flex items-center gap-3 mt-6">
+              <i /> Open to Summer 2027 product design internships
+            </p>
+            <div className="flex gap-6 mt-6 text-base underline underline-offset-4">
+              <a href="#work">Selected work ↓</a>
+              <Link href="/about">About me ↗</Link>
+            </div>
           </div>
-        </div>
       </section>
       <section id="work">
         <div className="sectionHead">
           <h2>Selected work</h2>
-          <span className="label">01 — 04</span>
+          <a className="label" href="#projects">01 — 04 ↓</a>
         </div>
-        <Cards items={featured} />
+        <Cards items={featured} showcase />
         <div className="allProjects">
           <Link className="pill" href="/playground">
-            All projects ↗
+            View all projects ↗
           </Link>
         </div>
       </section>
-      <section className="sectionHead mt-24">
-        <div>
-          <h2>Writing</h2>
-          <p className="mt-3">
-            Essays on aesthetics, media, and how people make sense of culture.
-          </p>
-        </div>
+      <section className="shelf mt-24" id="writing">
+        <p className="label mb-3">Writing</p>
+        <h2>Off the <em>screen.</em></h2>
+        <p className="mt-3 mx-auto max-w-xl">A collection of thoughts on the things we consume, the communities we build, and the culture we create online.</p>
+        <WritingList items={essays} />
       </section>
-      <WritingList items={essays} />
     </>
   );
 }

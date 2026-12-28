@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { projects, featured, essays, type Block } from "../_components/projects";
+import { Artwork, projects, featured, essays, type Block } from "../_components/projects";
 import Garden from "./Garden";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -60,7 +60,7 @@ function Content({ block: b }: { block: Block }) {
         </div>
         <div className="bg-stone-200 mt-1">
           <div
-            className="h-2 bg-blue-700"
+            className="h-2 bg-[var(--ink)]"
             style={{ width: `${(Number(value) / max) * 100}%` }}
           />
         </div>
@@ -78,12 +78,13 @@ export default async function Project(props: Props) {
     <>
       <div className="opening">
         <Link className="label" href={work ? "/#work" : "/playground"}>
-          ← {work ? "Work" : "Playground"} / {category}
+          ← {work ? "Work" : "All projects"} / {category}
         </Link>
         <h1>{story.title}</h1>
         <p>{story.intro}</p>
       </div>
-      <dl className="grid md:grid-cols-3 gap-6 border-y py-7 mb-14">
+      {work && <Artwork project={project} />}
+      <dl className="grid md:grid-cols-3 gap-6 border-y py-7 my-14">
         {Object.entries(story.details).map(([key, value]) => (
           <div key={key}>
             <dt className="label mb-2">{key}</dt>

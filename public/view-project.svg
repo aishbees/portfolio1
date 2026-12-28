@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 82 82">
+  <circle cx="41" cy="41" r="40" fill="#500e28" stroke="#eaf5ff"/>
+  <path d="M35 29l12-12m-12 0h12v12" fill="none" stroke="#ff9888" stroke-width="2"/>
+  <text x="41" y="46" text-anchor="middle" fill="white" font-family="sans-serif" font-size="13">View<tspan x="41" dy="15">project</tspan></text>
+</svg>

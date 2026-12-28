@@ -1,6 +1,6 @@
 {
   "title": "StudyTok",
-  "intro": "Can a search engine uncover how students perform productivity online? I turned 307 StudyTok records into a searchable research collection using NLP and information retrieval.",
+  "intro": "I built a search tool over 307 StudyTok records so researchers can separate studying from performed productivity. Mean precision@5 was 70% across six queries.",
   "details": {
     "Role": "Researcher · Developer",
     "Context": "INFO 202 · UC Berkeley · Fall 2026",
