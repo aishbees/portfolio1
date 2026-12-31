@@ -1,0 +1,83 @@
+.liquid {
+  .caseIntro {
+    display: grid;
+    align-items: center;
+    gap: 5vw;
+    padding: clamp(52px, 7vw, 100px) 0;
+    h1 {
+      margin: 24px 0;
+      font-size: clamp(44px, 6vw, 88px);
+      text-wrap: balance;
+      overflow-wrap: anywhere;
+    }
+    p {
+      color: #424650;
+      font-size: clamp(18px, 1.6vw, 23px);
+      max-width: 58ch;
+      line-height: 1.5;
+    }
+    img { height: auto; }
+    @media (min-width: 900px) {
+      &:has(> :nth-child(2)) { grid-template-columns: 1fr 1.1fr; }
+    }
+    @media (max-width: 899px) {
+      gap: 48px;
+      > :nth-child(2) { max-width: 560px; justify-self: center; width: 100%; }
+    }
+  }
+  .caseFacts, .nextStory { border-color: var(--rule); }
+  .caseFacts dd { overflow-wrap: anywhere; }
+  .columnsLayout aside {
+    color: #505560;
+    line-height: 1.4;
+    max-height: calc(100svh - 64px);
+    overflow: auto;
+  }
+  .columnsLayout nav { padding: 6px; }
+  .story {
+    color: #333741;
+    letter-spacing: -.015em;
+    overflow-wrap: anywhere;
+    h2 {
+      font-size: clamp(32px, 3.5vw, 50px);
+      letter-spacing: -.05em;
+      line-height: 1.07;
+      color: var(--ink);
+      margin: 0 0 22px;
+    }
+    section:target h2 { color: var(--accent); }
+    figure { min-width: 0; }
+    img { background: transparent; }
+    figcaption { color: #505560; text-align: center; font-size: 13px; }
+    blockquote {
+      color: var(--accent);
+      font: italic 400 clamp(32px, 3vw, 46px)/1.12 "Instrument Serif", serif;
+      border: none;
+      padding: 0;
+      letter-spacing: -.025em;
+    }
+    .metrics, .demo {
+      border-block: 1px solid var(--rule);
+      padding: 26px 0;
+      background: transparent;
+      border-radius: 0;
+    }
+    .metrics strong {
+      color: var(--accent);
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+    .demo > div { border-radius: 8px; }
+    .demo .solid { background: var(--accent); border: none; border-radius: 4px; }
+    .demo .solid:hover { background: var(--ink); }
+  }
+  .nextStory {
+    padding: 46px 0;
+    h3 { font-size: clamp(30px, 4vw, 60px); max-width: 28ch; }
+  }
+  @media (max-width: 767px) {
+    .columnsLayout aside { max-height: none; }
+    .columnsLayout nav { border-bottom: 1px solid var(--rule); padding-bottom: 26px; }
+  }
+}

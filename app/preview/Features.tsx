@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { featured } from "../_components/projects";
 
-function Illustration({ slug, image }: { slug: string; image: string }) {
+export function Illustration({ slug, image }: { slug: string; image: string }) {
   if (slug === "emergency-mode") {
     return (
       <div className="schedule">

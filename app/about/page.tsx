@@ -11,7 +11,7 @@ const artifacts = [
 ];
 
 export default function About() {
-  return <LiquidShell about><Biography /></LiquidShell>;
+  return <LiquidShell section="about"><Biography /></LiquidShell>;
 }
 
 function Biography() {

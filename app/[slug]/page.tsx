@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Artwork, projects, featured, essays, type Block } from "../_components/projects";
+import { projects, featured, essays, type Block } from "../_components/projects";
+import LiquidShell from "../_components/LiquidShell";
+import { Illustration } from "../preview/Features";
+import "./story.css";
 import Garden from "./Garden";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -58,9 +61,9 @@ function Content({ block: b }: { block: Block }) {
           {key}
           <b>{value}</b>
         </div>
-        <div className="bg-stone-200 mt-1">
+        <div className="bg-[var(--rule)] mt-1">
           <div
-            className="h-2 bg-[var(--ink)]"
+            className="h-2 bg-[var(--accent)]"
             style={{ width: `${(Number(value) / max) * 100}%` }}
           />
         </div>
@@ -73,18 +76,21 @@ export default async function Project(props: Props) {
   const project = await getProject(props);
   const { slug, story, category } = project;
   const work = featured.includes(project);
+  const essay = essays.includes(project);
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
   return (
-    <>
-      <div className="opening">
-        <Link className="label" href={work ? "/#work" : "/playground"}>
-          ← {work ? "Work" : "All projects"} / {category}
-        </Link>
-        <h1>{story.title}</h1>
-        <p>{story.intro}</p>
+    <LiquidShell section={essay ? "writing" : "work"}>
+      <div className="caseIntro">
+        <div>
+          <Link className="label" href={essay ? "/#writing" : work ? "/#work" : "/playground"}>
+            ← {essay ? "Writing" : work ? "Work" : "All projects"} / {category}
+          </Link>
+          <h1>{story.title}<em>.</em></h1>
+          <p>{story.intro}</p>
+        </div>
+        {work && <Illustration {...project} />}
       </div>
-      {work && <Artwork project={project} />}
-      <dl className="grid md:grid-cols-3 gap-6 border-y py-7 my-14">
+      <dl className="caseFacts grid md:grid-cols-3 gap-6 border-y py-7 mb-14">
         {Object.entries(story.details).map(([key, value]) => (
           <div key={key}>
             <dt className="label mb-2">{key}</dt>
@@ -104,7 +110,7 @@ export default async function Project(props: Props) {
           </nav>
         </aside>
         <article className="story" data-project={slug}>
-          {essays.includes(project) && slug !== "ngai" && (
+          {essay && slug !== "ngai" && (
             <Content
               block={{
                 image: `images/${slug}/${slug}-editorial.webp`,
@@ -123,10 +129,10 @@ export default async function Project(props: Props) {
           ))}
         </article>
       </div>
-      <Link href={"/" + next.slug} className="sectionHead">
-        <span className="label">Next project</span>
+      <Link href={"/" + next.slug} className="sectionHead nextStory">
+        <span className="label">{essays.includes(next) ? "Next essay" : "Next project"}</span>
         <h3>{next.story.title} ↗</h3>
       </Link>
-    </>
+    </LiquidShell>
   );
 }

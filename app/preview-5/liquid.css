@@ -9,7 +9,7 @@ html:has(.liquid) {
 .liquid {
   font-family: "Geist Variable", sans-serif;
   letter-spacing: -.025em;
-  nav, .statusLine, .liquidEnd {
+  > nav, .statusLine, .liquidEnd {
     display: flex;
     align-items: center;
     gap: clamp(16px, 3vw, 48px);
@@ -17,7 +17,8 @@ html:has(.liquid) {
     font-size: 15px;
     font-weight: 500;
   }
-  nav, .statusLine { border-bottom: 1px solid var(--rule); }
+  > nav, .statusLine { border-bottom: 1px solid var(--rule); }
+  > nav [aria-current] { color: var(--accent); }
   .wordmark {
     margin-right: auto;
     font-size: 23px;
@@ -128,7 +129,7 @@ html:has(.liquid) {
     div:hover { color: var(--accent); }
   }
   .featurePrint { width: 100%; box-shadow: 0 16px 34px #17192716; }
-  [data-project="cca-magazine"] img { transform: perspective(900px) rotateY(-9deg) rotateZ(3deg); }
+  .features [data-project="cca-magazine"] img { transform: perspective(900px) rotateY(-9deg) rotateZ(3deg); }
   .row .thumb { background: transparent; border-radius: 0; }
   #writing {
     margin: 120px 0 90px;
@@ -146,9 +147,13 @@ html:has(.liquid) {
     canvas { animation: liquidTurn 14s ease-in-out infinite alternate; }
   }
   @media (max-width: 740px) {
-    nav, .statusLine, .liquidEnd { font-size: 13px; gap: 12px; padding: 20px 0; }
+    > nav, .statusLine, .liquidEnd { font-size: 13px; gap: 12px; padding: 20px 0; }
     .wordmark { font-size: 18px; }
-    nav a:nth-child(2) { display: none; }
+    > nav { flex-wrap: wrap; }
+    @media (max-width: 380px) {
+      .wordmark { width: 100%; }
+      > nav { justify-content: space-between; }
+    }
     .liquidHero {
       grid-template-columns: 1fr;
       padding: 44px 0 32px;
