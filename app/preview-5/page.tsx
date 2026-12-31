@@ -1,7 +1,4 @@
-import "@fontsource-variable/geist";
-import "@fontsource-variable/geist-mono";
-import "@fontsource/instrument-serif/latin-400-italic.css";
-import "./liquid.css";
+import LiquidShell from "../_components/LiquidShell";
 import Chrome from "./Chrome";
 import Features from "../preview/Features";
 import { essays, experiments, featured, Rows, WritingList } from "../_components/projects";
@@ -28,14 +25,7 @@ function StudyGraphic() {
 
 export default function LiquidChrome() {
   return (
-    <div className="liquid">
-      <nav aria-label="Portfolio">
-        <a className="wordmark" href="#main">Aisha Kazi</a>
-        <a href="#work">Work</a>
-        <a href="#writing">Writing</a>
-        <a href="/about">About</a>
-        <a href="mailto:aishakazi2023@berkeley.edu">Contact ↗</a>
-      </nav>
+    <LiquidShell>
       <section className="liquidHero">
         <div>
           <p className="label">Product designer &nbsp; / &nbsp; UC Berkeley</p>
@@ -61,12 +51,6 @@ export default function LiquidChrome() {
         <h2>Off the <em>screen.</em></h2>
         <WritingList items={essays} />
       </section>
-      <div className="liquidEnd">
-        <a href="mailto:aishakazi2023@berkeley.edu">Get in touch ↗</a>
-        <a href="https://www.linkedin.com/in/aisha-i-kazi/">LinkedIn ↗</a>
-        <a href="mailto:aishakazi2023@berkeley.edu?subject=Resume%20request">Request résumé ↗</a>
-        <a href="#main">Back to top ↑</a>
-      </div>
-    </div>
+    </LiquidShell>
   );
 }
