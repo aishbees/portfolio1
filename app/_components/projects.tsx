@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import emergency from "../_content/emergency-mode.json";
+import adsignify from "../_content/adsignify.json";
 import plant from "../_content/grwth.json";
 import cca from "../_content/cca-magazine.json";
 import study from "../_content/studytok.json";
@@ -45,6 +46,14 @@ export const featured = [
     "images/emergency-mode/emergency-mode",
     "Helping students rethink their day when life interrupts their plans.",
     "4 interviews · 3 concepts tested",
+  ),
+  project(
+    "adsignify",
+    adsignify,
+    "Product strategy · UX/UI design",
+    "images/adsignify/user-profile",
+    "Designing mobile tools for IT administrators to manage accounts and groups in Microsoft Active Directory at Signifium.",
+    "Signifium LLC",
   ),
   project(
     "cca-magazine",
@@ -127,6 +136,12 @@ export function Artwork({ project: p }: { project: Project }) {
           <Image src="/images/emergency-mode/today.webp" alt="Original student schedule" width={606} height={1252} />
           <span aria-hidden="true">→</span>
           <Image src="/images/emergency-mode/plan.webp" alt="Revised study plan" width={606} height={1252} />
+        </>
+      ) : p.slug === "adsignify" ? (
+        <>
+          <Image src="/images/adsignify/groups.webp" alt="Group search" width={900} height={1837} sizes="(max-width: 768px) 26vw, 210px" />
+          <Image src="/images/adsignify/user-profile.webp" alt="User profile" width={900} height={1837} sizes="(max-width: 768px) 26vw, 210px" />
+          <Image src="/images/adsignify/account-settings.webp" alt="Account settings" width={900} height={1837} sizes="(max-width: 768px) 26vw, 210px" />
         </>
       ) : (
         <>

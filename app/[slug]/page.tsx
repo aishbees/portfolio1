@@ -103,7 +103,7 @@ export default async function Project(props: Props) {
             ))}
           </nav>
         </aside>
-        <article className="story">
+        <article className="story" data-project={slug}>
           {essays.includes(project) && slug !== "ngai" && (
             <Content
               block={{

@@ -1,0 +1,44 @@
+{
+  "title": "ADSignify",
+  "intro": "When someone gets locked out of their account, what does an IT administrator need to see on a phone? At Signifium, I worked on the mobile experience for managing Microsoft Active Directory.",
+  "details": {
+    "Company": "Signifium LLC",
+    "Role": "Product Strategist & UX/UI Designer",
+    "Timeline": "January 2025 – May 2026"
+  },
+  "sections": [
+    {
+      "heading": "From a directory to a task",
+      "blocks": [
+        { "text": "I worked with Signifium’s founder on enterprise Windows and Active Directory applications. I researched user needs and product workflows, then worked with technical stakeholders to turn requirements into interface designs." },
+        { "text": "A directory organizes information by users, computers, and groups. But a support request often starts with an action: “Can you unlock my account?” In ADSignify, Unlock Users sits right below Users in the main menu, so an administrator can go straight to the list of locked accounts." },
+        { "image": "images/adsignify/navigation-menu.webp", "caption": "The menu puts Unlock Users alongside directory categories." },
+        { "image": "images/adsignify/locked-users.webp", "caption": "Each locked account shows a name and timestamp." }
+      ]
+    },
+    {
+      "heading": "Checking the right account",
+      "blocks": [
+        { "text": "Two people can share a name. The profile brings the person’s photo, job title, and directory path together. The Account tab separates those identifying details from the controls that change access." },
+        { "image": "images/adsignify/user-profile.webp", "caption": "The Detail tab shows who the account belongs to." },
+        { "image": "images/adsignify/account-settings.webp", "caption": "Locked and enabled are separate states, with password settings below." }
+      ]
+    },
+    {
+      "heading": "Finding a group",
+      "blocks": [
+        { "text": "Group names alone can be hard to interpret. Search results pair each name with a description and member count. Opening a group reveals its scope and who manages it." },
+        { "image": "images/adsignify/groups.webp", "caption": "Search results for groups, including the nine-member Sales team." },
+        { "image": "images/adsignify/group-details.webp", "caption": "Sales group details, with tabs for members and parent groups." }
+      ]
+    },
+    {
+      "heading": "Before the first search",
+      "blocks": [
+        { "text": "Connecting to a directory takes more than a username and password. The sign-in form shows examples of accepted username and server formats next to the fields where administrators need them." },
+        { "image": "images/adsignify/login.webp", "caption": "Directory selection, credentials, server address, and SSL settings. Example connection details shown." },
+        { "text": "My work at Signifium also included product graphics, marketing visuals, and website design. I worked with the team to keep the way we presented features consistent with what people saw in the applications." }
+      ]
+    }
+  ]
+}
