@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { projects, featured, essays, type Block } from "../_components/projects";
+import { projects, featured, essays, writingDetails, type Block } from "../_components/projects";
 import LiquidShell from "../_components/LiquidShell";
+import EssayReader from "../_components/EssayReader";
 import { Illustration } from "../preview/Features";
 import "./story.css";
+import "../writing/writing.css";
 import Garden from "./Garden";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -77,18 +79,25 @@ export default async function Project(props: Props) {
   const { slug, story, category } = project;
   const work = featured.includes(project);
   const essay = essays.includes(project);
+  const writing = essay ? writingDetails[slug] : undefined;
   const next = projects[(projects.indexOf(project) + 1) % projects.length];
   return (
     <LiquidShell section={essay ? "writing" : "work"}>
       <div className="caseIntro">
         <div>
-          <Link className="label" href={essay ? "/#writing" : work ? "/#work" : "/playground"}>
+          <Link className="label" href={essay ? "/writing" : work ? "/#work" : "/playground"}>
             ← {essay ? "Writing" : work ? "Work" : "All projects"} / {category}
           </Link>
           <h1>{story.title}<em>.</em></h1>
           <p>{story.intro}</p>
         </div>
         {work && <Illustration {...project} />}
+        {essay && writing && (
+          <figure className="essayBook">
+            <img src={`/${project.image}.webp`} alt={writing.coverAlt} />
+            <figcaption>{writing.coverAlt}</figcaption>
+          </figure>
+        )}
       </div>
       <dl className="caseFacts grid md:grid-cols-3 gap-6 border-y py-7 mb-14">
         {Object.entries(story.details).map(([key, value]) => (
@@ -110,19 +119,14 @@ export default async function Project(props: Props) {
           </nav>
         </aside>
         <article className="story" data-project={slug}>
-          {essay && slug !== "ngai" && (
-            <Content
-              block={{
-                image: `images/${slug}/${slug}-editorial.webp`,
-                caption: "Conceptual editorial illustration",
-              }}
-            />
+          {essay && writing && (
+            <EssayReader title={story.title} pdf={writing.pdf} />
           )}
           {story.sections.map(({ heading, blocks }, i) => (
             <section className="mb-16" key={heading} id={`section-${i + 1}`}>
               <h2>{heading}</h2>
               {blocks.map((block, j) => (
-                <Content key={j} block={block} />
+                essay && block.image ? null : <Content key={j} block={block} />
               ))}
               {slug === "focus-garden" && i === 2 && <Garden />}
             </section>

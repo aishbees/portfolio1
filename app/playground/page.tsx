@@ -27,6 +27,7 @@ export default function Playground() {
         <p className="label">03 / Writing</p>
         <h2>Writing &amp; <em>research.</em></h2>
         <WritingList items={essays} />
+        <p className="writingMore"><a href="/writing">All writing, with the full essays ↗</a></p>
       </section>
     </LiquidShell>
   );

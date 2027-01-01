@@ -121,6 +121,35 @@ export const essays = [
   project("twilight", twilight, "Fandom", "images/twilight/twilight-cover",
     "How fandom transforms commercial entertainment into a shared cultural language."),
 ];
+export const writingDetails: Record<string, {
+  pdf: string;
+  coverAlt: string;
+  course: string;
+  date: string;
+  pages: string;
+}> = {
+  ngai: {
+    pdf: "/writing/ngai.pdf",
+    coverAlt: "Our Aesthetic Categories by Sianne Ngai",
+    course: "English 100 · UC Berkeley",
+    date: "November 14, 2025",
+    pages: "17 pages",
+  },
+  "american-psycho": {
+    pdf: "/writing/american-psycho.pdf",
+    coverAlt: "American Psycho by Bret Easton Ellis",
+    course: "Media 10 · UC Berkeley",
+    date: "September 29, 2023",
+    pages: "8 pages",
+  },
+  twilight: {
+    pdf: "/writing/twilight.pdf",
+    coverAlt: "Twilight by Stephenie Meyer",
+    course: "Media 10 · UC Berkeley",
+    date: "November 17, 2023",
+    pages: "7 pages",
+  },
+};
 export const projects = [...featured, ...experiments, ...essays];
 type Project = (typeof projects)[number];
 
@@ -217,7 +246,7 @@ export function WritingList({ items }: { items: Project[] }) {
           <span>
             <span className="label">{essay.category}</span>
             {essay.story.title}
-            <span className="text-sm leading-relaxed mt-2">{essay.description}</span>
+            <span className="writingDek">{essay.description}</span>
           </span>
           <span aria-hidden>↗</span>
         </Link>

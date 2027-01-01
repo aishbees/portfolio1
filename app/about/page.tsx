@@ -89,7 +89,7 @@ function Biography() {
         </div>
       </section>
 
-      <section className="bioChapter">
+      <section className="bioChapter currently">
         <h2>Currently</h2>
         <ul className="grid gap-3">
           <li>Pursuing my MIMS at UC Berkeley.</li>

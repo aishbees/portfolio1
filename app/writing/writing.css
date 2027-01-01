@@ -1,0 +1,108 @@
+.liquid .writingPage {
+  padding: 48px 0 80px;
+}
+.liquid .writingIntro h1 {
+  font-size: clamp(42px, 7vw, 88px);
+  margin: 18px 0 22px -.04em;
+  line-height: .94;
+}
+.liquid .writingIntro p:last-child {
+  max-width: 58ch;
+  font-size: clamp(17px, 1.5vw, 21px);
+  line-height: 1.5;
+  color: #424650;
+}
+.liquid .writingIndex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  margin: 36px 0 8px;
+  padding: 18px 0;
+  border-block: 1px solid var(--rule);
+  font-size: 15px;
+}
+.liquid .writingPiece {
+  padding: 42px 0 12px;
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: 24px;
+}
+.liquid .writingPieceHead {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  margin-bottom: 22px;
+}
+.liquid .writingPieceHead .writingCover {
+  width: 132px;
+  height: 198px;
+  transform: none;
+}
+.liquid .writingPiece h2 {
+  font-size: clamp(28px, 3.4vw, 44px);
+  margin: 8px 0 12px;
+  letter-spacing: -.05em;
+}
+.liquid .writingPieceHead p {
+  max-width: 58ch;
+  color: #424650;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.liquid .writingPiece dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0 0;
+}
+.liquid .writingPiece dd { margin: 4px 0 0; }
+.liquid .writingLinks {
+  display: flex;
+  gap: 22px;
+  margin-top: 18px;
+  font-weight: 550;
+}
+.liquid .essayReader {
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+.liquid .essayReaderBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--rule);
+  background: #f5f5f7;
+}
+.liquid .essayReader iframe {
+  display: block;
+  width: 100%;
+  height: min(68vh, 620px);
+  border: 0;
+  background: #ececef;
+}
+.liquid .essayReader.compact iframe {
+  height: min(58vh, 520px);
+}
+.liquid .essayBook {
+  display: grid;
+  place-items: center;
+}
+.liquid .essayBook img {
+  width: min(220px, 46vw);
+  height: auto;
+  background: transparent;
+  cursor: default;
+}
+@media (max-width: 740px) {
+  .liquid .writingPieceHead {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .liquid .writingPieceHead .writingCover {
+    width: 88px;
+    height: 132px;
+  }
+  .liquid .writingPiece dl { grid-template-columns: 1fr; gap: 10px; }
+}

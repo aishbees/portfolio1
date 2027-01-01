@@ -377,7 +377,13 @@ h3 {
 .writingList a > span:nth-child(2) {
   display: grid;
   gap: 4px;
-  max-width: 24ch;
+  max-width: 28ch;
+}
+.writingDek {
+  display: block;
+  font-size: 16px;
+  line-height: 1.45;
+  margin-top: 8px;
 }
 .writingList a:hover {
   color: var(--accent);

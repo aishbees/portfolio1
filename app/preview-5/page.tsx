@@ -50,6 +50,7 @@ export default function LiquidChrome() {
         <p className="label">Writing</p>
         <h2>Off the <em>screen.</em></h2>
         <WritingList items={essays} />
+        <p className="writingMore"><a href="/writing">All writing, with the full essays ↗</a></p>
       </section>
     </LiquidShell>
   );

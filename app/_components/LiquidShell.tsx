@@ -13,7 +13,7 @@ export default function LiquidShell({ children, section }: {
       <nav aria-label="Portfolio">
         <a className="wordmark" href={section ? "/" : "#main"}>Aisha Kazi</a>
         <a href={`${home}#work`} aria-current={section === "work" ? "location" : undefined}>Work</a>
-        <a href={`${home}#writing`} aria-current={section === "writing" ? "location" : undefined}>Writing</a>
+        <a href="/writing" aria-current={section === "writing" ? "page" : undefined}>Writing</a>
         <a href="/about" aria-current={section === "about" ? "page" : undefined}>About</a>
         <a href="mailto:aishakazi2023@berkeley.edu">Contact ↗</a>
       </nav>

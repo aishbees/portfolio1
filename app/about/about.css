@@ -66,6 +66,7 @@
   .projectStrip a:hover { outline: 1px solid var(--accent); outline-offset: 4px; }
   .bioChapter ul li { border-bottom: 1px solid var(--rule); padding-bottom: 14px; }
   .bioChapter ul li:last-child { color: var(--accent); }
+  .currently { margin-top: -28px; }
   @media (max-width: 767px) {
     .profile { grid-template-columns: 1fr; gap: 32px; }
     .profile h1 { font-size: 18vw; margin-block: 20px; }
